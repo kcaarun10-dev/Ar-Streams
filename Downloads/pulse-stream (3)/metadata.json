@@ -1,0 +1,8 @@
+{
+  "name": "Sportzfy TV",
+  "description": "A premium sports streaming experience with real-time match updates and global IPTV compatibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
